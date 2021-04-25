@@ -1,0 +1,1 @@
+Welcome to the SAL wiki! If you're looking to get started using SAL, head over to the [Getting Started](https://github.com/MegaPiggy/SAL/wiki/Getting-Started) page!
