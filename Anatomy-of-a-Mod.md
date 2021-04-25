@@ -6,7 +6,7 @@ This compiled .net binary contains all the code for your mod, pretty self explan
 
 # modinfo.json
 In order for a mod to be recognized by SAL it needs to have a file called modinfo.json, either as an embedded resource or in a folder with the dll. It contains data essential to SAL, such as the mod id, name, version, and dependencies.
-```json
+```
 {
   "id": "myfirstmod", // the internal ID SAL uses to refer to the mod
   "name": "My First Mod", // plaintext name for the mod
