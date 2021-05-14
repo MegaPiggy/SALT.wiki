@@ -6,6 +6,14 @@ If you're reading this you want to start developing mods with SAL. Great! These 
 * Basic knowledge of common Unity concepts such as components, gameobjects, prefabs, and scenes
 * A lot of patience
 
+## Installing SAL
+You can download SAL [here](https://www.nexusmods.com/smolame/mods/1)
+### Installation instructions
+* Download the installer
+* Place the installer in the Smol Ame directory
+* Run the installer
+* Done!
+
 ## Downloading a decompiler
 An important part of modding is understanding the code behind the game you're trying to mod. In Smol Ame, the source code is unavailable, but Smol Ame is written in a language that can be decompiled, which means it's source code can be reverse engineered and explored. To do this, you want to download a .NET decompiler, such as [DnSpy](https://github.com/0xd4d/dnSpy/releases) or [dotPeek](https://www.jetbrains.com/decompiler/download/#section=web-installer) and open Assembly-CSharp.dll found in <smol ame folder>/Smol Ame_Data/Managed
 
