@@ -1,1 +1,1 @@
-Welcome to the SAL wiki! If you're looking to get started using SAL, head over to the [Getting Started](https://github.com/MegaPiggy/SAL/wiki/Getting-Started) page!
+Welcome to the SALT wiki! If you're looking to get started using SALT, head over to the [Getting Started](https://github.com/MegaPiggy/SALT/wiki/Getting-Started) page!
