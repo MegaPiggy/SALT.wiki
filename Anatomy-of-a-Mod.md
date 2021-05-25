@@ -1,18 +1,19 @@
 # Introduction
-SAL mods have a very well defined structure behind them, and this page goes over that indepth.
+SALT mods have a very well defined structure behind them, and this page goes over that indepth.
 
 # The Mod DLL
 This compiled .net binary contains all the code for your mod, pretty self explanatory.
 
 # modinfo.json
-In order for a mod to be recognized by SAL it needs to have a file called modinfo.json, either as an embedded resource or in a folder with the dll. It contains data essential to SAL, such as the mod id, name, version, and dependencies.
+In order for a mod to be recognized by SALT it needs to have a file called modinfo.json, either as an embedded resource or in a folder with the dll. It contains data essential to SALT, such as the mod id, name, version, and dependencies.
 ```
 {
-  "id": "myfirstmod", // the internal ID SAL uses to refer to the mod
+  "id": "myfirstmod", // the internal ID SALT uses to refer to the mod
   "name": "My First Mod", // plaintext name for the mod
   "author": "MegaPiggy", // author of the mod
   "description": "This is the first mod I have ever made!", // description of the mod
   "version": "1.0", // current version of the mod
+  "nosave": false, // Whether or not you want your mod to not allowing saving level data
   "dependencies": [ // hard dependencies for the mod, in the format [modid] [version]
     "another_mod 1.0"
   ],
