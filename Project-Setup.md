@@ -1,8 +1,8 @@
 # Introduction
-Once you have an IDE setup, and SAL installed on an instance of Smol Ame, you're ready to create your first mod!
+Once you have an IDE setup, and SALT installed on an instance of Smol Ame, you're ready to create your first mod!
 
 ## Creating the project
-**If you already have a project you can skip to the section [Setting up the project](https://github.com/MegaPiggy/SAL/wiki/Project-Setup#setting-up-the-project)**
+**If you already have a project you can skip to the section [Setting up the project](https://github.com/MegaPiggy/SALT/wiki/Project-Setup#setting-up-the-project)**
 
 The first step in creating a mod is creating a **.NET Framework Class Library for C#** Project
 
@@ -28,14 +28,14 @@ Once you get to this menu select the Browse... option in the bottom right corner
 
 ![Browse](https://camo.githubusercontent.com/0e05a5696c8b1163cdfbdc35b360efa403adc8851b13df6b6f662104ebb21c60/68747470733a2f2f696d6775722e636f6d2f6a5048556c51462e706e67)
 
-The DLLs you will need are located in <smol ame game folder>/SlimeRancher_Data/Managed as well as <smol ame game folder>/SAL/Libs and they include, Assembly-CSharp_old.dll (NOT Assembly-CSharp-firstpass.dll or Assembly-CSharp.dll), SAL.dll, 0Harmony.dll and any UnityEngine DLLs you'll need for your mod (We'll start with UnityEngine.CoreModule.dll for now)
+The DLLs you will need are located in <smol ame game folder>/SlimeRancher_Data/Managed as well as <smol ame game folder>/SALT/Libs and they include, Assembly-CSharp_old.dll (NOT Assembly-CSharp-firstpass.dll or Assembly-CSharp.dll), SALT.dll (Don't mind the old photos, SAL was the old name for the loader), 0Harmony.dll and any UnityEngine DLLs you'll need for your mod (We'll start with UnityEngine.CoreModule.dll for now)
 
 ![Managed](https://i.imgur.com/ZFdEKSQ.png)
 
 ![Libs](https://i.imgur.com/1Q2xFBy.png)
 
 ### Setting up the modinfo.json
-Now that you have the correct DLLs imported it's time to make the file that allows SAL to recognize your mod as a mod. This file is known as the **modinfo.json**
+Now that you have the correct DLLs imported it's time to make the file that allows SALT to recognize your mod as a mod. This file is known as the **modinfo.json**
 
 To create a modinfo.json, right click on your project in the solution explorer and select **Add->New Item...**
 
@@ -57,19 +57,19 @@ If you'd like to copy and paste it as a template, it can be found right here (NO
   "version":  "1.0" 
 }
 ```
-After you've filled out your modinfo.json to your liking, save it, and select it in your solution explorer. At the bottom of the solution explorer, you'll find a bunch of information about the file, as well as an option that reads, **Build Action**, click on it and select **Embedded Resource**. This will make the C# compiler include your modinfo.json in your mods final .dll, and allow it to be recognized by SAL
+After you've filled out your modinfo.json to your liking, save it, and select it in your solution explorer. At the bottom of the solution explorer, you'll find a bunch of information about the file, as well as an option that reads, **Build Action**, click on it and select **Embedded Resource**. This will make the C# compiler include your modinfo.json in your mods final .dll, and allow it to be recognized by SALT
 
 ![Setting modinfo Build Action](https://i.imgur.com/A7hkUaV.png)
 
 Creating the ModEntryPoint
-Your first mod is almost ready to run! But first you need to create an entry point for your mod to start execution at. SAL provides an abstract class for this called ModEntryPoint in the SAL namespace. SAL will auto-detect a class extending ModEntryPoint and run the code found in certain methods inside it, PreLoad, Load, and PostLoad
+Your first mod is almost ready to run! But first you need to create an entry point for your mod to start execution at. SALT provides an abstract class for this called ModEntryPoint in the SALT namespace. SALT will auto-detect a class extending ModEntryPoint and run the code found in certain methods inside it, PreLoad, Load, and PostLoad
 
 ![PreLoad](https://i.imgur.com/rumaRYJ.png) ![Load](https://i.imgur.com/dFpEiU0.png) ![PostLoad](https://camo.githubusercontent.com/8236cf1a806b165a1d152adc2fb42f4da279dec765e77defe94a98dc1caeeb1a/68747470733a2f2f696d6775722e636f6d2f306e70316f344e2e706e67)
 
 The sample mods ModEntryPoint code can be found here:
 
 ```csharp
-using SAL;
+using SALT;
 using HarmonyLib;
 using System;
 using System.Collections.Generic;
@@ -128,8 +128,8 @@ To access the results of your build, right click on the project, select **Open F
 
 and navigate to ``bin/Debug`` In there, you should see your compiled mods DLL, in this case called MyFirstMod.dll as by default the output DLL has the same name as the name of your mod project.
 
-Now, to test your mod, simply drag and drop the dll into your ``SAL/Mods`` folder, and start the game.
+Now, to test your mod, simply drag and drop the dll into your ``SALT/Mods`` folder, and start the game.
 
-Then congratulations! You just made your first mod for SAL! To make it do something, read the rest of this wiki.
+Then congratulations! You just made your first mod for SALT! To make it do something, read the rest of this wiki.
 
 Happy modding
