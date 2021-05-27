@@ -13,7 +13,7 @@ In order for a mod to be recognized by SALT it needs to have a file called modin
   "author": "MegaPiggy", // author of the mod
   "description": "This is the first mod I have ever made!", // description of the mod
   "version": "1.0", // current version of the mod
-  "nosave": false, // Whether or not you want your mod to not allowing saving level data
+  "nosave": false, // a way to disable saving level data.
   "dependencies": [ // hard dependencies for the mod, in the format [modid] [version]
     "another_mod 1.0"
   ],
