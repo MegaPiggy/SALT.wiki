@@ -21,7 +21,7 @@ In order for a mod to be recognized by SALT it needs to have a file called modin
     "infinitejump"
   ],
   "load_before": [ // array of modids that your mod wants to loaded before (if present, not a hard dependency)
-    "something"
+    "slowgroundpound"
   ]
 }
 ```
