@@ -11,3 +11,6 @@ Can be accessed with ``MainScript.main`` after the preload step.
 ## PlayerScript
 Holds all data about the player, such as their checkpoints, selected character, speed and more<br/>
 Can be accessed with ``PlayerScript.player`` after the load step.
+
+## Levels
+A static class that contains methods to help figure out what level your character is playing in.
