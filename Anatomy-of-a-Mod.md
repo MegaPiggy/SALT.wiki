@@ -40,7 +40,7 @@ This step is a secondary loading step where you have access to MainScript.main, 
 PostLoad is a tertiary loading step where all modded data is registered, and thus can be manipulated. Use this step for manipulating existing objects or assets.
 
 ## CreateTexture2DFromImage
-Not a loading step, but it does help turn images that are embedded resources into textures.
+Not a loading step, but it does help turn images that are embedded resources into textures. Used like ``ModEntryPoint.CreateTexture2DFromImage("Name.png")``.
 
 ## CreateSpriteFromImage
-Not a loading step, but it does help turn images that are embedded resources into sprites.
+Not a loading step, but it does help turn images that are embedded resources into sprites. Used like ``ModEntryPoint.CreateSpriteFromImage("Name.png")``.
