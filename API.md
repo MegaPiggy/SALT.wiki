@@ -24,10 +24,10 @@ Class that helps with inputs.
 Gets an instance UserInputService from the static UserInputService.
 
 ### InputBegan
-An event to record when a key has been pressed.
+An event to record when a key has been pressed. Add to it like this ``UserInputService.Instance.InputBegan += Method``.
 
 ### InputEnded
-An event to record when a key has stopped being pressed.
+An event to record when a key has stopped being pressed. Add to it like this ``UserInputService.Instance.InputEnded += Method``.
 
 ***
 
