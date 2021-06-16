@@ -14,6 +14,23 @@ A way to stop saving from happening.
 
 ***
 
+# User Inputs
+Classes and methods that have to do with the keybinds.
+
+## UserInputService
+Class that helps with inputs.
+
+### Instance
+Gets an instance UserInputService from the static UserInputService.
+
+### InputBegan
+An event to record when a key has been pressed.
+
+### InputEnded
+An event to record when a key has stopped being pressed.
+
+***
+
 # Console
 Classes and methods that have to do with the SALT Console. Belongs in the ``SALT.Console`` namespace.<br/>
 
