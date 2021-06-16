@@ -38,3 +38,9 @@ This step is a secondary loading step where you have access to MainScript.main, 
 
 ## PostLoad
 PostLoad is a tertiary loading step where all modded data is registered, and thus can be manipulated. Use this step for manipulating existing objects or assets.
+
+## CreateTexture2DFromImage
+Not a loading step, but it does help turn images that are embedded resources into textures.
+
+## CreateSpriteFromImage
+Not a loading step, but it does help turn images that are embedded resources into sprites.
