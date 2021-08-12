@@ -39,6 +39,15 @@ This step is a secondary loading step where you have access to MainScript.main, 
 ## PostLoad
 PostLoad is a tertiary loading step where all modded data is registered, and thus can be manipulated. Use this step for manipulating existing objects or assets.
 
+## ReLoad
+This happens when the player presses the reload button in the console, or when they use the reload command in console.
+
+## Update
+A method that is run every frame. Not a loading step
+
+## UnLoad
+UnLoad gets called when the Smol Ame application is closed.
+
 ## CreateTexture2DFromImage
 Not a loading step, but it does help turn images that are embedded resources into textures. Used like ``ModEntryPoint.CreateTexture2DFromImage("Name.png")``.
 
