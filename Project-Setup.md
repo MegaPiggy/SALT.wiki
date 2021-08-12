@@ -108,6 +108,24 @@ namespace MyFirstMod
 
         }
 
+        // Called when the reload command/button is used
+        // Configs are reloaded right before this.
+        public override void ReLoad()
+        {
+
+        }
+
+        // Called when the game is exited
+        public override void UnLoad()
+        {
+
+        }
+
+        // Called every frame, if ModLoader.CurrentLoadingStep equals LoadingStep.FINISHED
+        public override void Update()
+        {
+
+        }
     }
 }
 ```
