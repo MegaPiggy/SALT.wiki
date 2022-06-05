@@ -45,6 +45,12 @@ This happens when the player presses the reload button in the console, or when t
 ## Update
 A method that is run every frame. Not a loading step
 
+## FixedUpdate
+A method that is run every fixed frame-rate frame. Not a loading step
+
+## LateUpdate
+A method that is run every frame after all mods' Update functions have been called. Not a loading step
+
 ## UnLoad
 UnLoad gets called when the Smol Ame application is closed.
 
