@@ -126,6 +126,18 @@ namespace MyFirstMod
         {
 
         }
+
+        // Called every fixed frame-rate frame, if ModLoader.CurrentLoadingStep equals LoadingStep.FINISHED
+        public override void FixedUpdate()
+        {
+
+        }
+
+        // Called every frame after all mods' Update functions have been called, if ModLoader.CurrentLoadingStep equals LoadingStep.FINISHED
+        public override void LateUpdate()
+        {
+
+        }
     }
 }
 ```
